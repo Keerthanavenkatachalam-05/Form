@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Registration form</title>
+    <link rel="icon" href="./Courseicon.png.png" >
+    <link rel="stylesheet" href="./Courseform.css">
+</head>
+<body> 
+    <h1 id="heading">Course Registration Form</h1>
+    <form action="https://cdn-icons-png.flaticon.com/128/8157/8157646.png" method="post">
+      <fieldset>
+        <legend>Personal Details</legend>
+        
+        <table>
+            <tr>
+            <td> <label for="fname">Name</label></td>
+            <td><input   name= "fname" type="text"   required placeholder="Ex:Keerthi"  maxlength="15">
+            <p class="tooltip">Enter your name</p>
+        </td>
+             </tr>
+
+            <tr><td> <label for="fsname">Surname</label></td>
+            <td><input  name = "fsname" type="text">
+             <p class="tooltip">Enter your surname</p></td></tr>
+
+            <tr><td><label for="fmobile">Mobile Number</label></td>
+            <td><input name = "fmobile" type="tel" required>
+            <p class="tooltip">Enter your mobile number</p></td></tr>
+
+            <tr><td><label for="femail">email</label></td>
+            <td><input   name = "femail" type="email" required>
+                <p class="tooltip"> Enter your email</p>
+                <img class="wrong" src="https://cdn-icons-png.flaticon.com/128/12702/12702749.png" alt="">
+                <img class="correct"  src="https://cdn-icons-png.flaticon.com/128/5290/5290058.png" alt="">
+             </td></tr>
+
+            <tr><td> <label for="fpass">Password</label></td>
+            <td><input id = "fpass" type="password" required><br></td></tr>
+
+            <tr><td><label for="cpass">Confirm password</label></td>
+            <td><input  name="cpass" type="password"  required><br></td></tr>
+
+            <tr><td> <label for="dob">Date of Birth</label></td>
+            <td><input name="dob" type="date"  required><br></td></tr>
+
+            <tr><td><label for="age">Age</label></td>
+            <td> <input name ="age" type="number"   min="18" max="45"><br></td></tr>
+
+            <tr><td> <label for="gender">Gender</label></td>
+            <td class="gender"> <input type="radio" name="Gender" value="male"> <label>Male</label>
+                 <input type="radio" name="Gender" value="female"> <label>Female</label>
+                 <input type="radio" name="Gender" value="other"> <label>Not mention</label></td></tr>
+
+            <tr>
+                <td><label for="Country">Select country</label></td>
+                <td>  <select >
+                    <option  value="Ind">India</option>
+                    <option  value="Aus">Australia</option>
+                    <option value="Jap">Japan</option>
+                    <option value="Sri">Srilanka</option>
+                </select></td>
+            </tr>
+
+            <tr><td>
+                <label for="profile">File upload</label>
+            </td>
+                  <td><input name="profile" type="file" name="" id=""  required></td></tr>
+        </table>
+          <input type="submit" value="submit">
+      </fieldset>
+        
+
+        
+       
+        
+       
+         
+        
+         
+        
+         
+       
+         
+        
+         
+       
+         
+        
+        
+        
+         
+        
+    </form>
+</body>
+</html>

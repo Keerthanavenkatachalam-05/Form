@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+body{
+    background-color: black;
+    color: white;
+}
+h1{
+    color:rgb(85, 221, 216);
+    background-color:#6497de;
+    text-align: center;
+    padding: 10px;
+    width: 400px;
+    margin: 20px auto;
+    border-radius: 20px;
+    border: 3px solid rgba(10, 88, 109, 0.893);
+    box-shadow: 15px 5px 10px rgb(127, 163, 221);
+    
+}
+form{
+
+}
+fieldset{
+    background-color:#6c9ff1;
+    width: 600px;
+    margin: 0px auto;
+    padding: 30px 30px;
+    border-radius: 16px;
+}
+legend{
+    background-color: aqua;
+    padding: 10px;
+    color: cadetblue;
+    border-radius: 10px;
+}
+.gender {
+    padding-top: 5px;
+}
+
+.gender input[type="radio"] {
+    margin-right: 8px;
+    margin-bottom: 8px;
+}
+
+.gender label {
+    font-size: 16px;
+}
+input[type=radio]{
+   width:10px
+}
+input,select{
+ padding: 10px;
+ width: 100%;
+ margin-bottom: 5px;
+ border-radius: 10px;
+ background-color: rgb(164, 73, 213);
+ color: black;
+ font-family: 'Times New Roman', Times, serif;
+ font-weight: 700;
+ letter-spacing: 1px;
+ font-size: 15px;
+}
+input:required{
+    border: 3px solid red;
+}
+input{
+    border: 3px dotted black;
+}
+ .tooltip{
+    background-color:aqua ;
+    padding: 5px;
+    margin-bottom: 10px;
+    border-radius: 3px;
+    color: black;
+    width: 150px;
+    text-align: center;
+    display: none;
+} 
+td label {
+  margin-right: 15px;
+}
+input:focus{
+    background-color: whitesmoke;
+}
+input:focus + .tooltip{
+  display: block;
+}
+
+.wrong ,.correct{
+    height: 30px;
+    width: 25px;
+    display: none;
+}
+
+input[type=email]:valid  ~ .correct{
+     display:block
+}
+input[type=email]:invalid ~ .wrong{
+    display: block;
+}
+
+
